@@ -1,0 +1,12 @@
+# OS metadata
+.DS_Store
+
+# Roblox Studio & Rojo build outputs
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+sourcemap.json
+
+# Logs
+*.log

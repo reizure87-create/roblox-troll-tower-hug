@@ -1,0 +1,27 @@
+{
+  "name": "roblox-troll-tower-hug",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "HugConfig": {
+        "$path": "src/Shared/HugConfig.lua"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "HugServer": {
+        "$path": "src/Server/HugServer.server.lua"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "HugController": {
+          "$path": "src/Client/HugController.client.lua"
+        }
+      }
+    }
+  }
+}
